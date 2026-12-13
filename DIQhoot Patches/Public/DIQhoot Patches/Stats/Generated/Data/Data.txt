@@ -1,4 +1,5 @@
 // Multiple changes here from HomeBrew - Comprehensive Reworks by HaVeNII7.
+// TODO: MCM every working value.
 
 // key "NPC max combat turn time","20"
 key "NPC max combat turn time","30"
